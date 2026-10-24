@@ -1,0 +1,36 @@
+# Cloudflare Pages project: https://stumbleclub.pages.dev
+name = "stumbleclub"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# REQUIRED: D1 database. Create it with `npx wrangler d1 create stumbleclub-db`
+# and paste the returned database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "stumbleclub-db"
+database_id = "3c9aff44-210d-4731-99a6-11d44b5ad403"
+migrations_dir = "migrations"
+
+# OPTIONAL: KV cache for random pools / trending / activity. `npx wrangler kv namespace create CACHE`
+[[kv_namespaces]]
+binding = "CACHE"
+id = "cf28b87412a04b4abcc27bcaa2ef6519"
+
+# OPTIONAL: R2 bucket for uploaded preview images. `npx wrangler r2 bucket create stumbleclub-media`
+# [[r2_buckets]]
+# binding = "MEDIA"
+# bucket_name = "stumbleclub-media"
+
+[vars]
+SITE_URL = "https://stumbleclub.pages.dev"
+# Public Turnstile site key (only used when TURNSTILE_SECRET is also set as a secret)
+TURNSTILE_SITE_KEY = ""
+
+# Secrets (never in this file) — set with `npx wrangler pages secret put NAME`:
+#   ADMIN_PASSWORD       (required for /admin, 12+ chars)
+#   MODERATOR_PASSWORD   (optional second role)
+#   IP_HASH_SALT         (required in production, random 32+ chars)
+#   TURNSTILE_SECRET     (recommended)
+#   SAFE_BROWSING_KEY    (optional Google Safe Browsing v4 key)
+#   EXTRA_BLOCKED_TERMS  (optional, comma separated)
