@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /saved
+Disallow: /collections
+Disallow: /c/
+Disallow: /profile
+Disallow: /search
+Disallow: /discover
+
+Sitemap: https://stumbleclub.pages.dev/sitemap.xml

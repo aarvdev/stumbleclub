@@ -1,0 +1,5 @@
+ADMIN_PASSWORD=change-me-to-a-long-password
+MODERATOR_PASSWORD=another-long-moderator-password
+IP_HASH_SALT=replace-with-random-32-chars
+# TURNSTILE_SECRET=
+# SAFE_BROWSING_KEY=
