@@ -1,0 +1,595 @@
+{
+ "discoveries": [
+  {
+   "id": 1,
+   "slug": "the-deep-sea",
+   "title": "The Deep Sea",
+   "domain": "neal.fun",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 2,
+   "slug": "space-elevator",
+   "title": "Space Elevator",
+   "domain": "neal.fun",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 3,
+   "slug": "the-password-game",
+   "title": "The Password Game",
+   "domain": "neal.fun",
+   "category": "Games"
+  },
+  {
+   "id": 4,
+   "slug": "radio-garden",
+   "title": "Radio Garden",
+   "domain": "radio.garden",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 5,
+   "slug": "windowswap",
+   "title": "WindowSwap",
+   "domain": "window-swap.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 6,
+   "slug": "drive-from-home",
+   "title": "Drive From Home",
+   "domain": "drivefromhome.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 7,
+   "slug": "the-true-size-of",
+   "title": "The True Size Of",
+   "domain": "thetruesize.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 8,
+   "slug": "pointer-pointer",
+   "title": "Pointer Pointer",
+   "domain": "pointerpointer.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 9,
+   "slug": "the-useless-web",
+   "title": "The Useless Web",
+   "domain": "theuselessweb.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 10,
+   "slug": "quick-draw",
+   "title": "Quick, Draw!",
+   "domain": "quickdraw.withgoogle.com",
+   "category": "Games"
+  },
+  {
+   "id": 11,
+   "slug": "song-maker",
+   "title": "Song Maker",
+   "domain": "musiclab.chromeexperiments.com",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 12,
+   "slug": "earth-a-global-map-of-wind",
+   "title": "earth :: a global map of wind",
+   "domain": "earth.nullschool.net",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 13,
+   "slug": "windy",
+   "title": "Windy",
+   "domain": "windy.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 14,
+   "slug": "ventusky",
+   "title": "Ventusky",
+   "domain": "ventusky.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 15,
+   "slug": "patatap",
+   "title": "Patatap",
+   "domain": "patatap.com",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 16,
+   "slug": "silk",
+   "title": "Silk",
+   "domain": "weavesilk.com",
+   "category": "Art & Design"
+  },
+  {
+   "id": 17,
+   "slug": "space-jam-1996-website",
+   "title": "Space Jam (1996) website",
+   "domain": "spacejam.com",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 18,
+   "slug": "cameron-s-world",
+   "title": "Cameron's World",
+   "domain": "cameronsworld.net",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 19,
+   "slug": "oldweb-today",
+   "title": "oldweb.today",
+   "domain": "oldweb.today",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 20,
+   "slug": "the-wayback-machine",
+   "title": "The Wayback Machine",
+   "domain": "web.archive.org",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 21,
+   "slug": "ms-dos-games-software-library",
+   "title": "MS-DOS Games Software Library",
+   "domain": "archive.org",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 22,
+   "slug": "poolsuite-fm",
+   "title": "Poolsuite FM",
+   "domain": "poolsuite.net",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 23,
+   "slug": "every-noise-at-once",
+   "title": "Every Noise at Once",
+   "domain": "everynoise.com",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 24,
+   "slug": "the-evolution-of-trust",
+   "title": "The Evolution of Trust",
+   "domain": "ncase.me",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 25,
+   "slug": "mechanical-watch",
+   "title": "Mechanical Watch",
+   "domain": "ciechanow.ski",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 26,
+   "slug": "koalas-to-the-max",
+   "title": "Koalas to the Max",
+   "domain": "koalastothemax.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 27,
+   "slug": "the-zoomquilt",
+   "title": "The Zoomquilt",
+   "domain": "zoomquilt.org",
+   "category": "Art & Design"
+  },
+  {
+   "id": 28,
+   "slug": "hacker-typer",
+   "title": "Hacker Typer",
+   "domain": "hackertyper.net",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 29,
+   "slug": "sandspiel",
+   "title": "Sandspiel",
+   "domain": "sandspiel.club",
+   "category": "Games"
+  },
+  {
+   "id": 30,
+   "slug": "little-alchemy-2",
+   "title": "Little Alchemy 2",
+   "domain": "littlealchemy2.com",
+   "category": "Games"
+  },
+  {
+   "id": 31,
+   "slug": "windows-93",
+   "title": "Windows 93",
+   "domain": "windows93.net",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 32,
+   "slug": "dwitter",
+   "title": "Dwitter",
+   "domain": "dwitter.net",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 33,
+   "slug": "shadertoy",
+   "title": "Shadertoy",
+   "domain": "shadertoy.com",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 34,
+   "slug": "openprocessing",
+   "title": "OpenProcessing",
+   "domain": "openprocessing.org",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 35,
+   "slug": "mapcrunch",
+   "title": "MapCrunch",
+   "domain": "mapcrunch.com",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 36,
+   "slug": "project-gutenberg",
+   "title": "Project Gutenberg",
+   "domain": "gutenberg.org",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 37,
+   "slug": "atlas-obscura",
+   "title": "Atlas Obscura",
+   "domain": "atlasobscura.com",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 38,
+   "slug": "wiby",
+   "title": "Wiby",
+   "domain": "wiby.me",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 39,
+   "slug": "marginalia-search",
+   "title": "Marginalia Search",
+   "domain": "marginalia-search.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 40,
+   "slug": "submarine-cable-map",
+   "title": "Submarine Cable Map",
+   "domain": "submarinecablemap.com",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 41,
+   "slug": "ads-b-exchange",
+   "title": "ADS-B Exchange",
+   "domain": "globe.adsbexchange.com",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 42,
+   "slug": "photopea",
+   "title": "Photopea",
+   "domain": "photopea.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 43,
+   "slug": "excalidraw",
+   "title": "Excalidraw",
+   "domain": "excalidraw.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 44,
+   "slug": "squoosh",
+   "title": "Squoosh",
+   "domain": "squoosh.app",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 45,
+   "slug": "tldraw",
+   "title": "tldraw",
+   "domain": "tldraw.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 46,
+   "slug": "lingscars",
+   "title": "LINGsCARS",
+   "domain": "lingscars.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 47,
+   "slug": "zombo-com-html5",
+   "title": "Zombo.com (HTML5)",
+   "domain": "html5zombo.com",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 48,
+   "slug": "the-pudding",
+   "title": "The Pudding",
+   "domain": "pudding.cool",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 49,
+   "slug": "histography",
+   "title": "Histography",
+   "domain": "histography.io",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 50,
+   "slug": "wikipedia-unusual-articles",
+   "title": "Wikipedia: Unusual Articles",
+   "domain": "en.wikipedia.org",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 51,
+   "slug": "incredibox",
+   "title": "Incredibox",
+   "domain": "incredibox.com",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 52,
+   "slug": "t-rex-runner",
+   "title": "T-Rex Runner",
+   "domain": "elgoog.im",
+   "category": "Games"
+  },
+  {
+   "id": 53,
+   "slug": "tetr-io",
+   "title": "TETR.IO",
+   "domain": "tetr.io",
+   "category": "Games"
+  },
+  {
+   "id": 54,
+   "slug": "slither-io",
+   "title": "slither.io",
+   "domain": "slither.io",
+   "category": "Games"
+  },
+  {
+   "id": 55,
+   "slug": "the-scale-of-the-universe-2",
+   "title": "The Scale of the Universe 2",
+   "domain": "htwins.net",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 56,
+   "slug": "asciiflow",
+   "title": "ASCIIFlow",
+   "domain": "asciiflow.com",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 57,
+   "slug": "mynoise",
+   "title": "myNoise",
+   "domain": "mynoise.net",
+   "category": "Useful Tools"
+  },
+  {
+   "id": 58,
+   "slug": "rainy-mood",
+   "title": "Rainy Mood",
+   "domain": "rainymood.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 59,
+   "slug": "pixel-thoughts",
+   "title": "Pixel Thoughts",
+   "domain": "pixelthoughts.co",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 60,
+   "slug": "this-is-sand",
+   "title": "This Is Sand",
+   "domain": "thisissand.com",
+   "category": "Art & Design"
+  },
+  {
+   "id": 61,
+   "slug": "letters-of-note",
+   "title": "Letters of Note",
+   "domain": "news.lettersofnote.com",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 62,
+   "slug": "folklore-org",
+   "title": "Folklore.org",
+   "domain": "folklore.org",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 63,
+   "slug": "textfiles-com",
+   "title": "textfiles.com",
+   "domain": "textfiles.com",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 64,
+   "slug": "bouncing-dvd-logo",
+   "title": "Bouncing DVD Logo",
+   "domain": "bouncingdvdlogo.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 65,
+   "slug": "townscaper-web-demo",
+   "title": "Townscaper (web demo)",
+   "domain": "oskarstalberg.com",
+   "category": "Art & Design"
+  },
+  {
+   "id": 66,
+   "slug": "100-000-stars",
+   "title": "100,000 Stars",
+   "domain": "stars.chromeexperiments.com",
+   "category": "Rabbit Holes"
+  },
+  {
+   "id": 67,
+   "slug": "bored-button",
+   "title": "Bored Button",
+   "domain": "boredbutton.com",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 68,
+   "slug": "agar-io",
+   "title": "Agar.io",
+   "domain": "agar.io",
+   "category": "Games"
+  },
+  {
+   "id": 69,
+   "slug": "open-culture",
+   "title": "Open Culture",
+   "domain": "openculture.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 70,
+   "slug": "radiooooo",
+   "title": "Radiooooo",
+   "domain": "radiooooo.com",
+   "category": "Hidden Gems"
+  },
+  {
+   "id": 71,
+   "slug": "inspirobot",
+   "title": "InspiroBot",
+   "domain": "inspirobot.me",
+   "category": "Weird Internet"
+  },
+  {
+   "id": 72,
+   "slug": "find-the-invisible-cow",
+   "title": "Find the Invisible Cow",
+   "domain": "findtheinvisiblecow.com",
+   "category": "Games"
+  },
+  {
+   "id": 73,
+   "slug": "alteredqualia",
+   "title": "AlteredQualia",
+   "domain": "alteredqualia.com",
+   "category": "Creative Experiments"
+  },
+  {
+   "id": 74,
+   "slug": "my-retro-tvs",
+   "title": "My Retro TVs",
+   "domain": "myretrotvs.com",
+   "category": "Forgotten Internet"
+  },
+  {
+   "id": 75,
+   "slug": "parable-of-the-polygons",
+   "title": "Parable of the Polygons",
+   "domain": "ncase.me",
+   "category": "Interesting Stories"
+  },
+  {
+   "id": 76,
+   "slug": "explorable-explanations",
+   "title": "Explorable Explanations",
+   "domain": "explorabl.es",
+   "category": "Hidden Gems"
+  }
+ ],
+ "trails": [
+  {
+   "slug": "the-old-web-time-machine",
+   "title": "The Old Web Time Machine",
+   "steps": 5,
+   "domains": [
+    "textfiles.com",
+    "cameronsworld.net",
+    "spacejam.com",
+    "oldweb.today",
+    "wiby.me"
+   ]
+  },
+  {
+   "slug": "scale-shock",
+   "title": "Scale Shock",
+   "steps": 4,
+   "domains": [
+    "neal.fun",
+    "neal.fun",
+    "htwins.net",
+    "stars.chromeexperiments.com"
+   ]
+  },
+  {
+   "slug": "ears-around-the-world",
+   "title": "Ears Around the World",
+   "steps": 4,
+   "domains": [
+    "radio.garden",
+    "radiooooo.com",
+    "drivefromhome.com",
+    "window-swap.com"
+   ]
+  },
+  {
+   "slug": "play-with-ideas",
+   "title": "Play With Ideas",
+   "steps": 4,
+   "domains": [
+    "ncase.me",
+    "ncase.me",
+    "ciechanow.ski",
+    "explorabl.es"
+   ]
+  },
+  {
+   "slug": "make-something-in-5-minutes",
+   "title": "Make Something in 5 Minutes",
+   "steps": 5,
+   "domains": [
+    "musiclab.chromeexperiments.com",
+    "patatap.com",
+    "weavesilk.com",
+    "thisissand.com",
+    "oskarstalberg.com"
+   ]
+  }
+ ]
+}
