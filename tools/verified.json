@@ -1,0 +1,638 @@
+[
+ {
+  "url": "https://neal.fun/deep-sea/",
+  "status": 403,
+  "final": "https://neal.fun/deep-sea/",
+  "title": "Just a moment...",
+  "og": null,
+  "len": 5296
+ },
+ {
+  "url": "https://neal.fun/space-elevator/",
+  "status": 403,
+  "final": "https://neal.fun/space-elevator/",
+  "title": "Just a moment...",
+  "og": null,
+  "len": 5322
+ },
+ {
+  "url": "https://neal.fun/password-game/",
+  "status": 403,
+  "final": "https://neal.fun/password-game/",
+  "title": "Just a moment...",
+  "og": null,
+  "len": 5316
+ },
+ {
+  "url": "https://radio.garden/",
+  "status": 200,
+  "final": "https://radio.garden/",
+  "title": "Radio Garden – Explore live radio by rotating the globe",
+  "og": "https://radio.garden/public/icons/rg-facebook-1.jpg",
+  "len": 35415
+ },
+ {
+  "url": "https://www.window-swap.com/",
+  "status": 200,
+  "final": "https://www.window-swap.com/",
+  "title": "WindowSwap - the calmest place on the internet",
+  "og": "https://www.window-swap.com/TwitterCardImg.png",
+  "len": 33344
+ },
+ {
+  "url": "https://www.drivenlisten.com/",
+  "status": 200,
+  "final": "https://drivefromhome.com/",
+  "title": "Drive From Home - POV Travel - Virtual Tours - Drive and Listen - Drive From Home",
+  "og": "https://drivefromhome.com/wp-content/uploads/2025/01/Cover-scaled.jpg",
+  "len": 400000
+ },
+ {
+  "url": "https://www.thetruesize.com/",
+  "status": 200,
+  "final": "https://thetruesize.com/",
+  "title": "The True Size Of ...",
+  "og": "https://thetruesize.com/img/og-card.png?v=3",
+  "len": 8043
+ },
+ {
+  "url": "https://pointerpointer.com/",
+  "status": 200,
+  "final": "https://pointerpointer.com/",
+  "title": "Pointer Pointer",
+  "og": "https://pointerpointer.com/like3.jpg",
+  "len": 3591
+ },
+ {
+  "url": "https://theuselessweb.com/",
+  "status": 200,
+  "final": "https://theuselessweb.com/",
+  "title": "The Useless Web",
+  "og": "https://theuselessweb.com/share-image-large.png",
+  "len": 6220
+ },
+ {
+  "url": "https://quickdraw.withgoogle.com/",
+  "status": 200,
+  "final": "https://quickdraw.withgoogle.com/",
+  "title": "Quick, Draw!",
+  "og": "https://quickdraw.withgoogle.com/static/shareimg.png",
+  "len": 18314
+ },
+ {
+  "url": "https://musiclab.chromeexperiments.com/Song-Maker/",
+  "status": 200,
+  "final": "https://musiclab.chromeexperiments.com/Song-Maker/",
+  "title": "Chrome Music Lab - Song Maker",
+  "og": null,
+  "len": 2944
+ },
+ {
+  "url": "https://earth.nullschool.net/",
+  "status": 200,
+  "final": "https://earth.nullschool.net/",
+  "title": "earth :: a global map of wind, weather, and ocean conditions",
+  "og": "https://earth.nullschool.net/sample.jpg",
+  "len": 87033
+ },
+ {
+  "url": "https://www.windy.com/",
+  "status": 200,
+  "final": "https://www.windy.com/",
+  "title": "Windy: Wind map & weather forecast",
+  "og": "https://www.windy.com/img/socialshare4.png",
+  "len": 8155
+ },
+ {
+  "url": "https://www.ventusky.com/",
+  "status": 403,
+  "final": "https://www.ventusky.com/",
+  "title": "Ventusky",
+  "og": null,
+  "len": 400000
+ },
+ {
+  "url": "https://www.patatap.com/",
+  "status": 200,
+  "final": "https://www.patatap.com/",
+  "title": "Patatap",
+  "og": "http://www.patatap.com/images/thumbnail.png",
+  "len": 8308
+ },
+ {
+  "url": "http://weavesilk.com/",
+  "status": 200,
+  "final": "http://weavesilk.com/",
+  "title": "Silk &ndash; Interactive Generative Art",
+  "og": "http://weavesilk.com/img/silk_thumb.png",
+  "len": 23451
+ },
+ {
+  "url": "https://www.spacejam.com/1996/",
+  "status": 200,
+  "final": "https://www.spacejam.com/1996/",
+  "title": "Space Jam",
+  "og": null,
+  "len": 6846
+ },
+ {
+  "url": "https://www.cameronsworld.net/",
+  "status": 200,
+  "final": "https://www.cameronsworld.net/",
+  "title": "Cameron's World",
+  "og": "https://www.cameronsworld.net/share-facebook.png",
+  "len": 129359
+ },
+ {
+  "url": "https://oldweb.today/",
+  "status": 200,
+  "final": "https://oldweb.today/",
+  "title": null,
+  "og": null,
+  "len": 669
+ },
+ {
+  "url": "https://web.archive.org/",
+  "status": 200,
+  "final": "https://web.archive.org/",
+  "title": "Wayback Machine",
+  "og": null,
+  "len": 145560
+ },
+ {
+  "url": "https://archive.org/details/softwarelibrary_msdos_games",
+  "status": 200,
+  "final": "https://archive.org/details/softwarelibrary_msdos_games",
+  "title": "Internet Archive: Digital Library of Free & Borrowable Texts, Movies, Music & Wayback Machine",
+  "og": null,
+  "len": 2224
+ },
+ {
+  "url": "https://poolside.fm/",
+  "status": 200,
+  "final": "https://poolsuite.net/",
+  "title": "Poolsuite ☼",
+  "og": "https://poolsuite.net/og.png",
+  "len": 4306
+ },
+ {
+  "url": "https://musicmap.info/",
+  "status": 0,
+  "error": "UND_ERR_SOCKET"
+ },
+ {
+  "url": "https://everynoise.com/",
+  "status": 200,
+  "final": "https://everynoise.com/",
+  "title": "Every Noise at Once",
+  "og": null,
+  "len": 400000
+ },
+ {
+  "url": "https://ncase.me/trust/",
+  "status": 200,
+  "final": "https://ncase.me/trust/",
+  "title": "The Evolution of Trust",
+  "og": "http://ncase.me/trust/social/thumbnail.png",
+  "len": 8119
+ },
+ {
+  "url": "https://ciechanow.ski/mechanical-watch/",
+  "status": 200,
+  "final": "https://ciechanow.ski/mechanical-watch/",
+  "title": "Mechanical Watch – Bartosz Ciechanowski",
+  "og": "https://ciechanow.ski/images/og/watch.png",
+  "len": 89375
+ },
+ {
+  "url": "https://www.koalastothemax.com/",
+  "status": 200,
+  "final": "https://www.koalastothemax.com/",
+  "title": "Koalas to the Max dot Com",
+  "og": null,
+  "len": 17245
+ },
+ {
+  "url": "https://zoomquilt.org/",
+  "status": 200,
+  "final": "https://zoomquilt.org/",
+  "title": "Zoomquilt - The infinitely zooming image",
+  "og": "https://zoomquilt.org/img/social.jpg",
+  "len": 9070
+ },
+ {
+  "url": "https://www.staggeringbeauty.com/",
+  "status": 0,
+  "error": "DEPTH_ZERO_SELF_SIGNED_CERT"
+ },
+ {
+  "url": "https://hackertyper.net/",
+  "status": 200,
+  "final": "https://hackertyper.net/",
+  "title": "Hacker Typer",
+  "og": null,
+  "len": 9101
+ },
+ {
+  "url": "https://sandspiel.club/",
+  "status": 200,
+  "final": "https://sandspiel.club/",
+  "title": "sandspiel",
+  "og": null,
+  "len": 3027
+ },
+ {
+  "url": "https://orteil.dashnet.org/cookieclicker/",
+  "status": 403,
+  "final": "https://orteil.dashnet.org/cookieclicker/",
+  "title": "Just a moment...",
+  "og": null,
+  "len": 5354
+ },
+ {
+  "url": "https://littlealchemy2.com/",
+  "status": 200,
+  "final": "https://littlealchemy2.com/",
+  "title": "Little Alchemy 2",
+  "og": "https://littlealchemy2.com/static/img/little-alchemy-2-fb-thumbnail.jpg",
+  "len": 5890
+ },
+ {
+  "url": "https://www.windows93.net/",
+  "status": 200,
+  "final": "https://www.windows93.net/",
+  "title": "WINDOWS93",
+  "og": null,
+  "len": 3426
+ },
+ {
+  "url": "https://www.dwitter.net/",
+  "status": 200,
+  "final": "https://www.dwitter.net/",
+  "title": "Dwitter  - javascript demos in 140 characters",
+  "og": null,
+  "len": 103040
+ },
+ {
+  "url": "https://www.shadertoy.com/",
+  "status": 403,
+  "final": "https://www.shadertoy.com/",
+  "title": null,
+  "og": null,
+  "len": 11
+ },
+ {
+  "url": "https://openprocessing.org/",
+  "status": 403,
+  "final": "https://openprocessing.org/",
+  "title": "Attention Required! | Cloudflare",
+  "og": null,
+  "len": 6331
+ },
+ {
+  "url": "https://www.mapcrunch.com/",
+  "status": 200,
+  "final": "https://www.mapcrunch.com/",
+  "title": "MapCrunch - Random Street View",
+  "og": "http://www.mapcrunch.com/images/screen.png",
+  "len": 35021
+ },
+ {
+  "url": "https://www.gutenberg.org/",
+  "status": 200,
+  "final": "https://www.gutenberg.org/",
+  "title": "Free eBooks | Project Gutenberg",
+  "og": "https://www.gutenberg.org/gutenberg/pg-logo-144x144.png",
+  "len": 30228
+ },
+ {
+  "url": "https://www.atlasobscura.com/",
+  "status": 403,
+  "final": "https://www.atlasobscura.com/",
+  "title": "Attention Required! | Cloudflare",
+  "og": null,
+  "len": 6026
+ },
+ {
+  "url": "https://wiby.me/",
+  "status": 200,
+  "final": "https://wiby.me/",
+  "title": "Wiby - Search Engine for the Classic Web",
+  "og": null,
+  "len": 1537
+ },
+ {
+  "url": "https://search.marginalia.nu/",
+  "status": 200,
+  "final": "https://marginalia-search.com/",
+  "title": "Marginalia Search",
+  "og": null,
+  "len": 10319
+ },
+ {
+  "url": "https://www.submarinecablemap.com/",
+  "status": 200,
+  "final": "https://www.submarinecablemap.com/",
+  "title": "Submarine Cable Map",
+  "og": null,
+  "len": 1483
+ },
+ {
+  "url": "https://globe.adsbexchange.com/",
+  "status": 200,
+  "final": "https://globe.adsbexchange.com/",
+  "title": "ADS-B Exchange - track aircraft live",
+  "og": null,
+  "len": 111069
+ },
+ {
+  "url": "https://www.photopea.com/",
+  "status": 200,
+  "final": "https://www.photopea.com/",
+  "title": "Photopea | Online Photo Editor",
+  "og": null,
+  "len": 16804
+ },
+ {
+  "url": "https://excalidraw.com/",
+  "status": 200,
+  "final": "https://excalidraw.com/",
+  "title": "Excalidraw Whiteboard",
+  "og": "https://excalidraw.com/og-image-3.png",
+  "len": 6924
+ },
+ {
+  "url": "https://squoosh.app/",
+  "status": 200,
+  "final": "https://squoosh.app/",
+  "title": "Squoosh",
+  "og": "https://squoosh.app/c/icon-large-maskable-c2078ced.png",
+  "len": 75213
+ },
+ {
+  "url": "https://www.tldraw.com/",
+  "status": 200,
+  "final": "https://www.tldraw.com/",
+  "title": "tldraw • very good free whiteboard",
+  "og": "https://www.tldraw.com/social-og.png",
+  "len": 20203
+ },
+ {
+  "url": "https://www.lingscars.com/",
+  "status": 403,
+  "final": "https://www.lingscars.com/",
+  "title": "Attention Required! | Cloudflare",
+  "og": null,
+  "len": 6032
+ },
+ {
+  "url": "https://html5zombo.com/",
+  "status": 200,
+  "final": "https://html5zombo.com/",
+  "title": "ZOMBO",
+  "og": null,
+  "len": 16495
+ },
+ {
+  "url": "https://pudding.cool/",
+  "status": 200,
+  "final": "https://pudding.cool/",
+  "title": "The Pudding",
+  "og": "https://pudding.cool/common/assets/social/og-facebook.jpg",
+  "len": 145471
+ },
+ {
+  "url": "https://histography.io/",
+  "status": 200,
+  "final": "https://histography.io/",
+  "title": "Histography - Timeline of History",
+  "og": "http://histography.io/histography.jpg",
+  "len": 6581
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Wikipedia:Unusual_articles",
+  "status": 429,
+  "final": "https://en.wikipedia.org/wiki/Wikipedia:Unusual_articles",
+  "title": "Wikimedia Error",
+  "og": null,
+  "len": 3584
+ },
+ {
+  "url": "https://www.incredibox.com/",
+  "status": 200,
+  "final": "https://www.incredibox.com/",
+  "title": "Incredibox",
+  "og": "https://www.incredibox.com/img/share/share-incredibox.png",
+  "len": 116744
+ },
+ {
+  "url": "https://elgoog.im/t-rex/",
+  "status": 200,
+  "final": "https://elgoog.im/dinosaur-game/",
+  "title": "Play Chrome Dinosaur Game - elgooG",
+  "og": "https://elgoog.im/assets/p/dinosaur-game/img/t-rex-dinosaur-game.jpg",
+  "len": 50975
+ },
+ {
+  "url": "https://tetr.io/",
+  "status": 200,
+  "final": "https://tetr.io/",
+  "title": "TETR.IO",
+  "og": "https://tetr.io/res/tetrio_social.png",
+  "len": 203889
+ },
+ {
+  "url": "https://slither.io/",
+  "status": 200,
+  "final": "http://slither.io/?a",
+  "title": "slither.io",
+  "og": "http://slither.io/s/fbthumb5.jpg",
+  "len": 14449
+ },
+ {
+  "url": "https://htwins.net/scale2/",
+  "status": 200,
+  "final": "https://htwins.net/scale2/",
+  "title": "The Scale of the Universe 2",
+  "og": null,
+  "len": 7177
+ },
+ {
+  "url": "https://asciiflow.com/",
+  "status": 200,
+  "final": "https://asciiflow.com/",
+  "title": "ASCIIFlow",
+  "og": null,
+  "len": 5239
+ },
+ {
+  "url": "https://mynoise.net/",
+  "status": 200,
+  "final": "https://mynoise.net/",
+  "title": "myNoise: Soundscapes for Focus, Sleep & Calm",
+  "og": "https://mynoise.net/Pix/card_logo.png",
+  "len": 187950
+ },
+ {
+  "url": "https://www.rainymood.com/",
+  "status": 200,
+  "final": "https://www.rainymood.com/",
+  "title": "Rainy Mood • Rain Sounds for Sleep & Study",
+  "og": "https://www.rainymood.com/rm2/img/og.jpg",
+  "len": 26876
+ },
+ {
+  "url": "https://www.pixelthoughts.co/",
+  "status": 200,
+  "final": "https://www.pixelthoughts.co/",
+  "title": "Pixel Thoughts: Clear Your Mind in 60 Seconds",
+  "og": "https://www.pixelthoughts.co/static/images/og-card.jpg",
+  "len": 38719
+ },
+ {
+  "url": "https://thisissand.com/",
+  "status": 200,
+  "final": "https://thisissand.com/",
+  "title": "Thisissand",
+  "og": null,
+  "len": 2437
+ },
+ {
+  "url": "https://lettersofnote.com/",
+  "status": 200,
+  "final": "https://news.lettersofnote.com/",
+  "title": "Letters of Note | Shaun Usher | Substack",
+  "og": "https://substackcdn.com/image/fetch/$s_!1UAz!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f08c121-b0ba-454e-bae3-61c44be6926d_306x306.png",
+  "len": 114432
+ },
+ {
+  "url": "https://www.folklore.org/",
+  "status": 200,
+  "final": "https://www.folklore.org/",
+  "title": null,
+  "og": null,
+  "len": 179
+ },
+ {
+  "url": "http://www.textfiles.com/",
+  "status": 200,
+  "final": "http://www.textfiles.com/",
+  "title": "T E X T F I L E S D O T C O M",
+  "og": null,
+  "len": 10584
+ },
+ {
+  "url": "https://bouncingdvdlogo.com/",
+  "status": 200,
+  "final": "https://bouncingdvdlogo.com/",
+  "title": "Bouncing DVD logo",
+  "og": null,
+  "len": 1669
+ },
+ {
+  "url": "https://oskarstalberg.com/Townscaper/",
+  "status": 200,
+  "final": "https://oskarstalberg.com/Townscaper/",
+  "title": "Townscaper",
+  "og": null,
+  "len": 3010
+ },
+ {
+  "url": "https://www.museumofendangeredsounds.com/",
+  "status": 0,
+  "error": "ENOTFOUND"
+ },
+ {
+  "url": "https://stars.chromeexperiments.com/",
+  "status": 200,
+  "final": "https://stars.chromeexperiments.com/",
+  "title": "100,000 Stars",
+  "og": null,
+  "len": 10498
+ },
+ {
+  "url": "https://www.boredbutton.com/",
+  "status": 200,
+  "final": "https://www.boredbutton.com/",
+  "title": "Bored? Press the Bored Button!",
+  "og": "https://www.boredbutton.com/i/bb-fb.jpg",
+  "len": 5294
+ },
+ {
+  "url": "https://agar.io/",
+  "status": 200,
+  "final": "https://agar.io/",
+  "title": "Agar.io",
+  "og": "https://agar.io/img/1200x630.png",
+  "len": 8573
+ },
+ {
+  "url": "https://www.openculture.com/",
+  "status": 200,
+  "final": "https://www.openculture.com/",
+  "title": "The best free cultural & educational media on the web - Open Culture",
+  "og": "https://www.openculture.com/wp-content/themes/openculture_v4c/images/OC-newlogo.png",
+  "len": 309599
+ },
+ {
+  "url": "https://www.radiooooo.com/",
+  "status": 200,
+  "final": "https://app.radiooooo.com/",
+  "title": "Radiooooo",
+  "og": "https://asset.radiooooo.com/radiooooo.png",
+  "len": 8224
+ },
+ {
+  "url": "https://inspirobot.me/",
+  "status": 200,
+  "final": "https://inspirobot.me/",
+  "title": "InspiroBot",
+  "og": "https://inspirobot.me/images/inspirobot-dark-green.png",
+  "len": 16227
+ },
+ {
+  "url": "https://findtheinvisiblecow.com/",
+  "status": 200,
+  "final": "https://findtheinvisiblecow.com/",
+  "title": "Find the Invisible Cow",
+  "og": "http://findtheinvisiblecow.com/og-image.png",
+  "len": 2073
+ },
+ {
+  "url": "https://alteredqualia.com/",
+  "status": 200,
+  "final": "https://alteredqualia.com/",
+  "title": "AlteredQualia",
+  "og": null,
+  "len": 32749
+ },
+ {
+  "url": "https://www.therestartpage.com/",
+  "status": 0,
+  "error": "DEPTH_ZERO_SELF_SIGNED_CERT"
+ },
+ {
+  "url": "https://myretrotvs.com/",
+  "status": 200,
+  "final": "https://www.myretrotvs.com/",
+  "title": "MyRetroTVs: Retro TV From the 1950s to the 2010s",
+  "og": "https://www.myretrotvs.com/share-logo-v3.png",
+  "len": 19841
+ },
+ {
+  "url": "https://ncase.me/polygons/",
+  "status": 200,
+  "final": "https://ncase.me/polygons/",
+  "title": "Parable of the Polygons - a playable post on the shape of society",
+  "og": "http://ncase.me/polygons/social/thumbnail.png",
+  "len": 18649
+ },
+ {
+  "url": "https://explorabl.es/",
+  "status": 200,
+  "final": "https://explorabl.es/",
+  "title": "Explorable Explanations",
+  "og": "http://explorabl.es/-sharing/index.png",
+  "len": 4832
+ }
+]
